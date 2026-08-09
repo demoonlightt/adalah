@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ray Wapwap 🌸 — Links</title>
+    <meta name="description" content="All of Ray Wapwap's social media and links in one place. Follow me on TikTok, Instagram, YouTube, Discord, and more!" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Nunito:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      *, *::before, *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --pink-light: #fce4ec;
+        --pink-soft: #f8bbd0;
+        --pink-mid: #f48fb1;
+        --pink-deep: #e91e8c;
+        --pink-rose: #e57399;
+        --lilac: #f3d9f5;
+        --lilac-mid: #dba8e8;
+        --cream: #fff8fb;
+        --white-glass: rgba(255, 255, 255, 0.72);
+        --white-glass2: rgba(255, 255, 255, 0.45);
+        --text-dark: #5c2d4e;
+        --text-mid: #9b6080;
+        --text-light: #c9a0b8;
+        --shadow-pink: rgba(232, 100, 155, 0.18);
+        --shadow-rose: rgba(173, 60, 120, 0.12);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Nunito", sans-serif;
+        min-height: 100vh;
+        background: linear-gradient(
+          160deg,
+          #fce4ec 0%,
+          #f8d7f0 25%,
+          #ede0f8 50%,
+          #fce4ec 75%,
+          #ffd6e7 100%
+        );
+        background-attachment: fixed;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 16px 60px;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      /* ── ANIMATED BG BLOBS ── */
+      body::before,
+      body::after {
+        content: "";
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(70px);
+        pointer-events: none;
+        z-index: 0;
+        animation: blobFloat 8s ease-in-out infinite alternate;
+      }
+      body::before {
+        width: 420px;
+        height: 420px;
+        background: radial-gradient(circle, rgba(248, 187, 208, 0.45), transparent 70%);
+        top: -100px;
+        left: -80px;
+      }
+      body::after {
+        width: 380px;
+        height: 380px;
+        background: radial-gradient(circle, rgba(219, 168, 232, 0.4), transparent 70%);
+        bottom: -60px;
+        right: -60px;
+        animation-delay: -4s;
+      }
+      @keyframes blobFloat {
+        0%   { transform: translate(0, 0) scale(1); }
+        100% { transform: translate(30px, 20px) scale(1.08); }
+      }
+
+      /* ── FLOATING PETALS ── */
+      .petals {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        overflow: hidden;
+      }
+      .petal {
+        position: absolute;
+        border-radius: 60% 40% 60% 40% / 50% 60% 40% 50%;
+        animation: petalFall linear infinite;
+        opacity: 0;
+      }
+      @keyframes petalFall {
+        0%   { transform: translateY(-60px) rotate(0deg); opacity: 0; }
+        10%  { opacity: 0.35; }
+        90%  { opacity: 0.2; }
+        100% { transform: translateY(110vh) rotate(540deg); opacity: 0; }
+      }
+
+      /* ── WRAPPER ── */
+      .wrapper {
+        width: 100%;
+        max-width: 480px;
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+      }
+
+      /* ── PROFILE SECTION ── */
+      .profile {
+        text-align: center;
+        margin-bottom: 30px;
+        animation: fadeSlideDown 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      }
+      @keyframes fadeSlideDown {
+        from { opacity: 0; transform: translateY(-30px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+
+      .avatar-wrap {
+        position: relative;
+        display: inline-block;
+        margin-bottom: 18px;
+      }
+      .avatar-ring {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #f48fb1, #ce93d8, #f8bbd0, #e57399);
+        background-size: 200% 200%;
+        animation: gradientSpin 4s ease infinite;
+        padding: 3px;
+        box-shadow:
+          0 0 0 5px rgba(248, 187, 208, 0.25),
+          0 12px 40px rgba(232, 100, 155, 0.28);
+      }
+      @keyframes gradientSpin {
+        0%   { background-position: 0% 50%; }
+        50%  { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .avatar-inner {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #fce4ec, #f3d9f5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 46px;
+        overflow: hidden;
+      }
+      .avatar-inner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+
+      /* Online badge */
+      .online-badge {
+        position: absolute;
+        bottom: 6px;
+        right: 6px;
+        width: 22px;
+        height: 22px;
+        background: linear-gradient(135deg, #a5d6a7, #66bb6a);
+        border-radius: 50%;
+        border: 3px solid #fff;
+        box-shadow: 0 2px 8px rgba(102, 187, 106, 0.4);
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(102, 187, 106, 0.4); }
+        50%       { box-shadow: 0 0 0 7px rgba(102, 187, 106, 0); }
+      }
+
+      .profile-name {
+        font-family: "Playfair Display", serif;
+        font-size: 32px;
+        font-weight: 700;
+        background: linear-gradient(135deg, #c2185b, #ad7fa8, #e57399);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+      }
+
+      .profile-handle {
+        font-size: 14px;
+        color: var(--text-mid);
+        font-weight: 600;
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+      }
+
+      .profile-bio {
+        font-size: 14px;
+        color: var(--text-mid);
+        line-height: 1.75;
+        max-width: 360px;
+        margin: 0 auto 16px;
+      }
+
+      /* Social mini icons row */
+      .mini-socials {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+      .mini-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        color: #fff;
+        text-decoration: none;
+        transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s;
+      }
+      .mini-icon:hover {
+        transform: scale(1.22) rotate(-8deg);
+        box-shadow: 0 6px 20px rgba(173, 60, 120, 0.3);
+      }
+      .mini-tiktok   { background: linear-gradient(135deg, #1a1a2e, #e91e8c); }
+      .mini-ig       { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+      .mini-yt       { background: linear-gradient(135deg, #ff0000, #cc0000); }
+      .mini-discord  { background: linear-gradient(135deg, #5865f2, #7289da); }
+
+      /* ── DIVIDER ── */
+      .divider {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 24px;
+      }
+      .divider::before, .divider::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(232, 100, 155, 0.35), transparent);
+      }
+      .divider-icon {
+        font-size: 16px;
+        color: var(--pink-mid);
+        opacity: 0.7;
+      }
+
+      /* ── LINK CARDS ── */
+      .links {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .link-card {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 16px 22px;
+        background: var(--white-glass);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(248, 187, 208, 0.55);
+        border-radius: 18px;
+        text-decoration: none;
+        color: var(--text-dark);
+        box-shadow:
+          0 4px 20px var(--shadow-pink),
+          inset 0 1px 0 rgba(255, 255, 255, 0.65);
+        transition:
+          transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+          box-shadow 0.25s ease,
+          background 0.2s ease;
+        position: relative;
+        overflow: hidden;
+        animation: fadeSlideUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      }
+
+      .link-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(255,255,255,0.25) 0%, transparent 60%);
+        pointer-events: none;
+      }
+
+      .link-card:hover {
+        transform: translateY(-4px) scale(1.015);
+        box-shadow:
+          0 14px 40px var(--shadow-pink),
+          0 4px 12px var(--shadow-rose),
+          inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        background: rgba(255, 255, 255, 0.85);
+      }
+
+      .link-card:active {
+        transform: translateY(-1px) scale(1.005);
+      }
+
+      @keyframes fadeSlideUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+
+      /* Stagger animations */
+      .link-card:nth-of-type(1) { animation-delay: 0.12s; }
+      .link-card:nth-of-type(2) { animation-delay: 0.18s; }
+      .link-card:nth-of-type(3) { animation-delay: 0.24s; }
+      .link-card:nth-of-type(4) { animation-delay: 0.30s; }
+      .link-card:nth-of-type(5) { animation-delay: 0.36s; }
+      .link-card:nth-of-type(6) { animation-delay: 0.42s; }
+      .link-card:nth-of-type(7) { animation-delay: 0.48s; }
+      .link-card:nth-of-type(8) { animation-delay: 0.54s; }
+      .link-card:nth-of-type(9) { animation-delay: 0.60s; }
+      .pc-spec-card             { animation-delay: 0.66s; }
+
+      /* Icon pill */
+      .link-icon-wrap {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        flex-shrink: 0;
+        color: #fff;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+        transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+      .link-card:hover .link-icon-wrap {
+        transform: scale(1.12) rotate(-6deg);
+      }
+
+      /* Brand icon colors */
+      .icon-discord   { background: linear-gradient(135deg, #5865f2, #7289da); }
+      .icon-saweria   { background: linear-gradient(135deg, #fa9e1b, #f36c21); }
+      .icon-trakteer  { background: linear-gradient(135deg, #e12729, #be1e2d); }
+      .icon-sociabuzz { background: linear-gradient(135deg, #ff6b6b, #ee5a24); }
+      .icon-ig        { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366); }
+      .icon-tiktok    { background: linear-gradient(135deg, #1a1a2e, #e91e8c); }
+      .icon-youtube   { background: linear-gradient(135deg, #ff0000, #cc0000); }
+      .icon-steam     { background: linear-gradient(135deg, #1b2838, #2a475e); }
+      .icon-spec      { background: linear-gradient(135deg, #8e44ad, #dba8e8); }
+
+      /* ── SECTION HEADERS ── */
+      .section-header {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 22px 0 10px;
+        animation: fadeSlideUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      }
+      .section-header:first-of-type {
+        margin-top: 6px;
+      }
+      .section-header-line {
+        flex: 1;
+        height: 1.5px;
+        background: linear-gradient(90deg, transparent, rgba(232, 100, 155, 0.45), transparent);
+      }
+      .section-header-badge {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-family: "Nunito", sans-serif;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        color: var(--text-dark);
+        background: var(--white-glass);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding: 6px 16px;
+        border-radius: 20px;
+        border: 1px solid rgba(248, 187, 208, 0.65);
+        box-shadow: 0 4px 14px var(--shadow-pink);
+      }
+      .section-header-badge i {
+        color: var(--pink-deep);
+        font-size: 14px;
+      }
+
+      /* ── SPEK PC MODAL POPUP ── */
+      .modal-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(80, 50, 65, 0.45);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+      .modal-overlay.active {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .modal-card {
+        position: relative;
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 28px 22px 24px;
+        width: 100%;
+        max-width: 410px;
+        max-height: 85vh;
+        overflow-y: auto;
+        box-shadow:
+          0 20px 50px rgba(0, 0, 0, 0.18),
+          0 0 0 1px rgba(248, 187, 208, 0.5);
+        transform: scale(0.92) translateY(15px);
+        transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        scrollbar-width: thin;
+        scrollbar-color: var(--pink-mid) transparent;
+      }
+      .modal-card::-webkit-scrollbar {
+        width: 5px;
+      }
+      .modal-card::-webkit-scrollbar-thumb {
+        background-color: var(--pink-mid);
+        border-radius: 10px;
+      }
+      .modal-overlay.active .modal-card {
+        transform: scale(1) translateY(0);
+      }
+
+      .modal-close {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: #fce4ec;
+        border: none;
+        color: #880e4f;
+        font-size: 20px;
+        font-weight: 700;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1;
+        transition: background 0.2s ease, transform 0.2s ease;
+      }
+      .modal-close:hover {
+        background: #f8bbd0;
+        transform: scale(1.1);
+      }
+
+      .modal-title {
+        font-family: "Playfair Display", serif;
+        font-size: 22px;
+        font-weight: 700;
+        color: #4a2c3d;
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 0 24px;
+      }
+
+      .modal-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .modal-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: #ffffff;
+        border: 1.5px solid #ffe4ed;
+        border-radius: 16px;
+        padding: 13px 18px;
+        box-shadow: 0 2px 8px rgba(248, 187, 208, 0.15);
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      .modal-item:hover {
+        transform: translateY(-1px);
+        border-color: #f48fb1;
+        box-shadow: 0 4px 12px rgba(244, 143, 177, 0.25);
+      }
+
+      .modal-sparkle {
+        color: #e8649b;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+
+      .modal-item-text {
+        font-size: 13.5px;
+        font-weight: 700;
+        color: #4a2c3d;
+        letter-spacing: 0.2px;
+      }
+
+      /* Make button link-card look identical to anchor link-card */
+      button.link-card {
+        width: 100%;
+        text-align: left;
+        border: 1px solid rgba(248, 187, 208, 0.55);
+        font-family: inherit;
+        background: var(--white-glass);
+        cursor: pointer;
+      }
+
+      .link-text {
+        flex: 1;
+        min-width: 0;
+      }
+      .link-title {
+        font-size: 15px;
+        font-weight: 800;
+        color: var(--text-dark);
+        letter-spacing: 0.3px;
+      }
+
+      .link-arrow {
+        font-size: 16px;
+        color: var(--pink-mid);
+        opacity: 0.7;
+        transition: transform 0.22s ease, opacity 0.22s ease;
+        flex-shrink: 0;
+      }
+      .link-card:hover .link-arrow {
+        transform: translateX(4px);
+        opacity: 1;
+      }
+
+      /* ── SPARKLE DECORATION ── */
+      .sparkles {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+      }
+      .sparkle {
+        position: absolute;
+        font-size: 14px;
+        animation: sparkleTwinkle ease-in-out infinite;
+        opacity: 0;
+        color: var(--pink-mid);
+      }
+      @keyframes sparkleTwinkle {
+        0%, 100% { opacity: 0;    transform: scale(0.5) rotate(0deg); }
+        50%       { opacity: 0.55; transform: scale(1) rotate(180deg); }
+      }
+
+      /* ── FOOTER ── */
+      .footer {
+        margin-top: 36px;
+        text-align: center;
+        animation: fadeSlideUp 0.6s ease 0.6s both;
+        position: relative;
+        z-index: 1;
+      }
+      .footer-quote {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 14px;
+        color: var(--text-mid);
+        margin-bottom: 8px;
+        opacity: 0.85;
+      }
+      .footer-copy {
+        font-size: 11.5px;
+        color: var(--text-light);
+        font-weight: 600;
+      }
+      .footer-heart {
+        color: var(--pink-rose);
+        display: inline-block;
+        animation: heartbeat 1.4s ease-in-out infinite;
+      }
+      @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        14%       { transform: scale(1.25); }
+        28%       { transform: scale(1); }
+        42%       { transform: scale(1.15); }
+        56%       { transform: scale(1); }
+      }
+
+      /* ── RESPONSIVE ── */
+      @media (max-width: 520px) {
+        body { padding: 30px 12px 50px; }
+        .profile-name { font-size: 26px; }
+        .avatar-ring { width: 90px; height: 90px; }
+        .link-card { padding: 14px 16px; gap: 12px; }
+        .link-icon-wrap { width: 42px; height: 42px; font-size: 19px; border-radius: 12px; }
+        .link-title { font-size: 14px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Floating petals -->
+    <div class="petals" id="petals"></div>
+
+    <!-- Sparkles -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <div class="wrapper">
+
+      <!-- ── PROFILE ── -->
+      <section class="profile" aria-label="Profile">
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <img
+                src="avatar.jpg"
+                alt="Ray Wapwap"
+                onerror="this.style.display='none'; this.parentNode.innerHTML='🌸';"
+              />
+            </div>
+          </div>
+          <div class="online-badge" title="Online"></div>
+        </div>
+
+        <h1 class="profile-name">Ray Wapwap</h1>
+        <p class="profile-handle">@raywapwap</p>
+        <p class="profile-bio">
+          Hi Wapers! ♡ I really appreciate every kind of support you give~<br />
+          Jangan lupa join discord ya manies! 🎀
+        </p>
+
+        <!-- Mini social icons -->
+        <div class="mini-socials" aria-label="Quick social links">
+          <a href="https://www.tiktok.com/@raywapwap" target="_blank" rel="noopener" class="mini-icon mini-tiktok" id="mini-tiktok" title="TikTok" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/raywapwap" target="_blank" rel="noopener" class="mini-icon mini-ig" id="mini-ig" title="Instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.youtube.com/@raywapwap" target="_blank" rel="noopener" class="mini-icon mini-yt" id="mini-yt" title="YouTube" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="https://discord.gg/Ek4rtxppX4" target="_blank" rel="noopener" class="mini-icon mini-discord" id="mini-discord" title="Discord" aria-label="Discord">
+            <i class="fab fa-discord"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- ── DIVIDER ── -->
+      <div class="divider" aria-hidden="true">
+        <span class="divider-icon">✦</span>
+      </div>
+
+      <!-- ── LINK CARDS ── -->
+      <nav class="links" aria-label="Social media and external links">
+
+        <!-- ==================== DONATE SECTION ==================== -->
+        <div class="section-header">
+          <div class="section-header-line"></div>
+          <div class="section-header-badge">
+            <i class="fas fa-heart"></i> Donate
+          </div>
+          <div class="section-header-line"></div>
+        </div>
+
+        <!-- Sociabuzz -->
+        <a
+          href="https://sociabuzz.com/demondemoon/tribe"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-sociabuzz"
+          aria-label="Support me on Sociabuzz"
+        >
+          <div class="link-icon-wrap icon-sociabuzz">
+            <i class="fas fa-gift"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Sociabuzz</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- Trakteer -->
+        <a
+          href="https://trakteer.id/demoonlightt"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-trakteer"
+          aria-label="Support me on Trakteer"
+        >
+          <div class="link-icon-wrap icon-trakteer">
+            <i class="fas fa-mug-hot"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Trakteer</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- Saweria -->
+        <a
+          href="https://saweria.co/raywapwap"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-saweria"
+          aria-label="Support me on Saweria"
+        >
+          <div class="link-icon-wrap icon-saweria">
+            <i class="fas fa-hand-holding-heart"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Saweria</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+
+        <!-- ==================== SOSIAL MEDIA SECTION ==================== -->
+        <div class="section-header">
+          <div class="section-header-line"></div>
+          <div class="section-header-badge">
+            <i class="fas fa-share-nodes"></i> Sosial Media
+          </div>
+          <div class="section-header-line"></div>
+        </div>
+
+        <!-- Discord -->
+        <a
+          href="https://discord.gg/Ek4rtxppX4"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-discord"
+          aria-label="Join Discord Server"
+        >
+          <div class="link-icon-wrap icon-discord">
+            <i class="fab fa-discord"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Discord Server</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/raywapwap"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-instagram"
+          aria-label="Follow on Instagram"
+        >
+          <div class="link-icon-wrap icon-ig">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Instagram</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a
+          href="https://www.tiktok.com/@raywapwap"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-tiktok"
+          aria-label="Follow on TikTok"
+        >
+          <div class="link-icon-wrap icon-tiktok">
+            <i class="fab fa-tiktok"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">TikTok</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- YouTube -->
+        <a
+          href="https://www.youtube.com/@raywapwap"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-youtube"
+          aria-label="Subscribe on YouTube"
+        >
+          <div class="link-icon-wrap icon-youtube">
+            <i class="fab fa-youtube"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">YouTube</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+        <!-- Steam -->
+        <a
+          href="https://s.team/p/jtrh-tmnr/thhgfkqb"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-card"
+          id="link-steam"
+          aria-label="Add me on Steam"
+        >
+          <div class="link-icon-wrap icon-steam">
+            <i class="fab fa-steam"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Steam</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </a>
+
+
+        <!-- ==================== SPEK PC SECTION ==================== -->
+        <div class="section-header">
+          <div class="section-header-line"></div>
+          <div class="section-header-badge">
+            <i class="fas fa-desktop"></i> Spek PC
+          </div>
+          <div class="section-header-line"></div>
+        </div>
+
+        <!-- Spek PC Link Card (Opens Modal) -->
+        <button
+          type="button"
+          class="link-card"
+          id="btn-spek-pc"
+          aria-label="Spek PC"
+        >
+          <div class="link-icon-wrap icon-spec">
+            <i class="fas fa-desktop"></i>
+          </div>
+          <div class="link-text">
+            <div class="link-title">Spek PC</div>
+          </div>
+          <i class="fas fa-chevron-right link-arrow"></i>
+        </button>
+
+      </nav>
+
+      <!-- ── FOOTER ── -->
+      <footer class="footer" aria-label="Footer">
+        <p class="footer-quote">"Every kind of support means the world to me ♡"</p>
+        <p class="footer-copy">
+          made with <span class="footer-heart">♥</span> by Ray Wapwap &nbsp;·&nbsp; 2025
+        </p>
+      </footer>
+
+    </div>
+
+    <!-- ── SPEK PC MODAL ── -->
+    <div class="modal-overlay" id="spek-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+        <h2 class="modal-title">My PC Setup & Specs 💻</h2>
+        <div class="modal-list">
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Acer Nitro 5 AN515-58</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Intel Core i7-12650H</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">NVIDIA GeForce RTX 4060 Laptop GPU</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">16GB DDR5 Dual Channel</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Skyworth H24G1 Monitor</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Kinera Celest Wyvern Pro IEM</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Sades Orpheus Microphone</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Fantech Luminous C50 Webcam</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Fantech Aria XD7 One Piece Edition Mouse</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Royal Kludge Mechanical Keyboard (80%)</span>
+          </div>
+          <div class="modal-item">
+            <span class="modal-sparkle">✦</span>
+            <span class="modal-item-text">Fantech EOS Pro</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      /* ── Floating Petals ── */
+      (function () {
+        const container = document.getElementById("petals");
+        const colors = [
+          "rgba(248,187,208,0.55)",
+          "rgba(244,143,177,0.45)",
+          "rgba(219,168,232,0.45)",
+          "rgba(255,182,213,0.5)",
+          "rgba(243,217,245,0.5)",
+        ];
+        const count = 18;
+        for (let i = 0; i < count; i++) {
+          const p = document.createElement("div");
+          p.className = "petal";
+          const size = Math.random() * 12 + 7;
+          p.style.cssText = `
+            width: ${size}px;
+            height: ${size * 0.75}px;
+            background: ${colors[Math.floor(Math.random() * colors.length)]};
+            left: ${Math.random() * 100}%;
+            animation-duration: ${Math.random() * 8 + 8}s;
+            animation-delay: ${Math.random() * -14}s;
+          `;
+          container.appendChild(p);
+        }
+      })();
+
+      /* ── Sparkles ── */
+      (function () {
+        const container = document.getElementById("sparkles");
+        const symbols = ["✦", "✧", "✨", "⋆", "˚", "·"];
+        const count = 16;
+        for (let i = 0; i < count; i++) {
+          const s = document.createElement("span");
+          s.className = "sparkle";
+          s.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+          s.style.cssText = `
+            left: ${Math.random() * 95}%;
+            top: ${Math.random() * 95}%;
+            animation-duration: ${Math.random() * 3 + 2.5}s;
+            animation-delay: ${Math.random() * -5}s;
+            font-size: ${Math.random() * 10 + 10}px;
+          `;
+          container.appendChild(s);
+        }
+      })();
+
+      /* ── Spek PC Modal Handler ── */
+      (function () {
+        const btn = document.getElementById("btn-spek-pc");
+        const modal = document.getElementById("spek-modal");
+        const closeBtn = document.getElementById("modal-close-btn");
+
+        if (btn && modal && closeBtn) {
+          function openModal() {
+            modal.classList.add("active");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+          }
+
+          function closeModal() {
+            modal.classList.remove("active");
+            modal.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+          }
+
+          btn.addEventListener("click", openModal);
+          closeBtn.addEventListener("click", closeModal);
+
+          modal.addEventListener("click", function (e) {
+            if (e.target === modal) {
+              closeModal();
+            }
+          });
+
+          document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && modal.classList.contains("active")) {
+              closeModal();
+            }
+          });
+        }
+      })();
+
+      /* ── Ripple click effect on cards ── */
+      document.querySelectorAll(".link-card").forEach((card) => {
+        card.addEventListener("click", function (e) {
+          const ripple = document.createElement("span");
+          const rect = card.getBoundingClientRect();
+          const size = Math.max(rect.width, rect.height) * 1.5;
+          ripple.style.cssText = `
+            position: absolute;
+            border-radius: 50%;
+            width: ${size}px;
+            height: ${size}px;
+            left: ${e.clientX - rect.left - size / 2}px;
+            top: ${e.clientY - rect.top - size / 2}px;
+            background: rgba(248, 187, 208, 0.38);
+            transform: scale(0);
+            animation: rippleAnim 0.55s ease-out forwards;
+            pointer-events: none;
+            z-index: 10;
+          `;
+          card.appendChild(ripple);
+          const style = document.createElement("style");
+          style.textContent = `
+            @keyframes rippleAnim {
+              to { transform: scale(1); opacity: 0; }
+            }
+          `;
+          document.head.appendChild(style);
+          ripple.addEventListener("animationend", () => ripple.remove());
+        });
+      });
+    </script>
+  </body>
+</html>
